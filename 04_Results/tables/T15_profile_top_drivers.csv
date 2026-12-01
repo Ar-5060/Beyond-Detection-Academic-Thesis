@@ -1,0 +1,17 @@
+﻿profile_id,profile_name,rank,feature,feature_type,mean_abs_shap_in_profile,mean_shap_in_profile,profile_mean_value,sample_mean_value,std_diff_vs_sample,risk_direction,elevated_in_risk_direction,raises_risk_on_average
+1,Low-risk casual users,1,(none: no modifiable driver elevated in this profile),,,,,,,,,
+2,Moderate users,1,(none: no modifiable driver elevated in this profile),,,,,,,,,
+3,"Preoccupied users (high salience, low conflict)",1,reason_overcome_loneliness,modifiable: motive for use,0.0348,0.0045,0.6415,0.5278,0.2277,higher = more risk,True,True
+3,"Preoccupied users (high salience, low conflict)",2,log_fb_friends,modifiable: usage behaviour,0.0264,0.0022,3.032,2.8423,0.4565,higher = more risk,True,True
+3,"Preoccupied users (high salience, low conflict)",3,peak_use_all_day,modifiable: usage behaviour,0.0152,0.0016,0.4906,0.3722,0.2446,higher = more risk,True,True
+3,"Preoccupied users (high salience, low conflict)",4,log_reactions_per_day,modifiable: usage behaviour,0.0147,-0.0044,1.9066,1.5443,0.4418,higher = more risk,True,False
+3,"Preoccupied users (high salience, low conflict)",5,bedtime_hours_after_9pm,modifiable: psychological / sleep,0.0112,-0.0001,4.0959,3.6049,0.3612,higher = more risk,True,False
+4,Compulsive-conflict users (relapse and conflict),1,pss_helplessness,modifiable: psychological / sleep,0.0545,0.0094,13.1198,11.1128,0.4075,higher = more risk,True,True
+4,Compulsive-conflict users (relapse and conflict),2,gad7_total,modifiable: psychological / sleep,0.0405,-0.002,8.1903,6.8308,0.2974,higher = more risk,True,False
+4,Compulsive-conflict users (relapse and conflict),3,phq9_total,modifiable: psychological / sleep,0.0372,-0.0033,9.0679,7.5693,0.3069,higher = more risk,True,False
+4,Compulsive-conflict users (relapse and conflict),4,reason_overcome_loneliness,modifiable: motive for use,0.0335,0.0032,0.6605,0.5278,0.2657,higher = more risk,True,True
+5,Pervasive high-risk users,1,pss_helplessness,modifiable: psychological / sleep,0.0522,0.0316,14.9886,11.1128,0.7869,higher = more risk,True,True
+5,Pervasive high-risk users,2,gad7_total,modifiable: psychological / sleep,0.0412,0.0209,10.6762,6.8308,0.8411,higher = more risk,True,True
+5,Pervasive high-risk users,3,phq9_total,modifiable: psychological / sleep,0.0392,0.0167,12.3143,7.5693,0.9716,higher = more risk,True,True
+5,Pervasive high-risk users,4,reason_overcome_loneliness,modifiable: motive for use,0.0327,0.0046,0.6857,0.5278,0.3161,higher = more risk,True,True
+5,Pervasive high-risk users,5,log_fb_friends,modifiable: usage behaviour,0.0265,-0.005,2.957,2.8423,0.2761,higher = more risk,True,False

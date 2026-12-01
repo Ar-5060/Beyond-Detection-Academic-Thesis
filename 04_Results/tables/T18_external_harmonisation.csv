@@ -1,0 +1,3 @@
+﻿dataset,n,female_pct,age_21_plus_pct,urban_pct,phq9_mean,phq9_ge10_pct,addiction5_mean,addiction5_alpha,phq9_alpha,spearman_phq9_addiction
+Karim 2022,720,55.5,66.6,63.5,7.57,29.2,10.94,0.696,0.789,0.377
+Mosharrafa,380,40.0,78.9,41.3,8.15,33.4,15.45,0.818,0.851,0.57

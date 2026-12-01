@@ -1,0 +1,15 @@
+﻿scenario,target,n,n_positive,model,ROC_AUC,ROC_AUC_sd,PR_AUC,PR_AUC_sd,top5_shap_features,R2,R2_sd,MAE,MAE_sd
+S0 primary (reference),label_polythetic,720,212.0,L1 logistic regression,0.782,0.006,0.565,0.009,,,,,
+S0 primary (reference),label_polythetic,720,212.0,Random forest,0.81,0.003,0.636,0.01,"pss_helplessness, gad7_total, phq9_total, reason_overcome_loneliness, psqi_global",,,,
+S1 monothetic label,label_monothetic,720,50.0,L1 logistic regression,0.77,0.013,0.205,0.017,,,,,
+S1 monothetic label,label_monothetic,720,50.0,Random forest,0.775,0.011,0.284,0.012,"pss_helplessness, phq9_total, psqi_global, gad7_total, years_on_social_media",,,,
+S2 component-mean label,label_component_mean,720,100.0,L1 logistic regression,0.795,0.01,0.369,0.03,,,,,
+S2 component-mean label,label_component_mean,720,100.0,Random forest,0.829,0.011,0.462,0.031,"pss_helplessness, gad7_total, psqi_global, phq9_total, bedtime_hours_after_9pm",,,,
+S3 + CIAS-26 total,label_polythetic,720,212.0,L1 logistic regression,0.848,0.006,0.698,0.011,,,,,
+S3 + CIAS-26 total,label_polythetic,720,212.0,Random forest,0.866,0.002,0.727,0.009,"cias_total, pss_helplessness, gad7_total, phq9_total, reason_overcome_loneliness",,,,
+S4 + perceived impact items,label_polythetic,720,212.0,L1 logistic regression,0.797,0.007,0.598,0.014,,,,,
+S4 + perceived impact items,label_polythetic,720,212.0,Random forest,0.826,0.002,0.676,0.005,"pss_helplessness, gad7_total, impact_academic_negative, phq9_total, reason_overcome_loneliness",,,,
+S5 PSS-10 total instead of helplessness,label_polythetic,720,212.0,L1 logistic regression,0.775,0.007,0.563,0.01,,,,,
+S5 PSS-10 total instead of helplessness,label_polythetic,720,212.0,Random forest,0.807,0.007,0.63,0.013,"pss10_total, gad7_total, phq9_total, reason_overcome_loneliness, psqi_global",,,,
+S6 continuous BFAS-18 total,bfas_total,720,,Ridge regression,,,,,,0.346,0.009,8.034,0.055
+S6 continuous BFAS-18 total,bfas_total,720,,Random forest regressor,,,,,"pss_helplessness, phq9_total, gad7_total, log_reactions_per_day, bedtime_hours_after_9pm",0.36,0.013,7.929,0.028

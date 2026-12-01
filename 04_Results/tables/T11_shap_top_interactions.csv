@@ -1,0 +1,16 @@
+﻿feature_1,feature_2,mean_abs_interaction
+gad7_total,pss_helplessness,0.0104
+phq9_total,pss_helplessness,0.00996
+phq9_total,gad7_total,0.00819
+reason_overcome_loneliness,pss_helplessness,0.0058
+gad7_total,psqi_global,0.00576
+log_fb_friends,pss_helplessness,0.00541
+daily_internet_hours,phq9_total,0.00539
+phq9_total,psqi_global,0.00538
+pss_helplessness,psqi_global,0.00534
+reason_overcome_loneliness,phq9_total,0.00492
+log_reactions_per_day,pss_helplessness,0.0049
+log_fb_friends,gad7_total,0.00465
+daily_internet_hours,gad7_total,0.00449
+reason_overcome_loneliness,gad7_total,0.00445
+pss_helplessness,bedtime_hours_after_9pm,0.00439

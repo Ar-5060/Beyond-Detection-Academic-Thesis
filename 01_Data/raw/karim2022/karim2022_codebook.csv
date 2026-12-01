@@ -1,0 +1,203 @@
+variable,label,value_labels,n_missing,n_unique,min,max,count_999,values_without_label
+Age,Age of the respondents,,0,12,16.0,999.0,5,
+Sex,Sex of the respondents,0=Male; 1=Female,1,2,0.0,1.0,0,
+Session,Session of students,,0,6,1516.0,2021.0,0,
+Religion,Religion of the respondents,1=Islam; 2=Hindu; 3=Christian; 4=Buddhist; 88=Others,0,5,1.0,88.0,0,
+Father_edu,Father's educational qualification,0=No formal education; 1=Informal education; 2=Primary; 3=Secondary and higher secondary; 4=Honors/ Masters; 5=Higher; 88=Others,0,8,0.0,88.0,0,8.0
+Father_occu,Father's primary occupation,0=Unemployed; 1=Doctor; 2=Engineer; 3=Teaching; 4=Business; 5=Working in NGO; 6=Law enforcement officer; 7=Entrepreneur; 8=Farmer; 9=Animal farmer; 88=Others,0,11,0.0,88.0,0,
+Mother_edu,Mother's educational qualification,0=No formal education; 1=Informan education; 2=Primary; 3=Secondary and higher secondary; 4=Honours/ Masters; 5=Higher; 88=Others,0,7,0.0,88.0,0,
+Mother_occu,Mother's primary occupation,0=Do household chores; 1=Doctor; 2=Engineer; 3=Teaching; 4=Business; 5=Working in NGO; 6=Law enforcement officer; 7=Entrepreneur; 8=Animal farmer; 88=Others,0,10,0.0,88.0,0,
+Avg_mon_Income,Average monthly income of family,,0,53,999.0,400000.0,2,
+Personal_Income,Do you have personal income?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Source_Personal_Income,What is the source of your personal Income?,0=Tuition; 1=Business; 2=Internet related; 3=Related to Industrial Culture; 4=Technical; 5=Part time job; 88=Others; 999=no personal income/ do not want to disclose,0,6,0.0,999.0,530,
+Amount_earn,Amount of personal Income,,0,26,1.0,25000.0,544,
+Marital_Status,What Is Your Marital Status?,0=Married; 1=Unmarried,0,2,0.0,1.0,0,
+Edu_Spouse,Spouse  Educational Qualification,0=No formal education; 1=Informal education; 2=Primary; 3=Secondary and higher secondary; 4=Honors/ Masters; 5=Higher; 88=Others,0,7,1.0,999.0,689,999.0
+Occ_Spouse,Spouse occupational status,0=Tuition; 1=Business; 2=Internet related; 3=Related to Industrial culture; 4=Technical; 5=Part time Job; 88=Others,0,7,0.0,999.0,692,999.0
+Spouse_Income,Spouse Income in taka,,0,13,1.0,100000.0,700,
+Residence,Kind of place of living,0=Rural; 1=Urban; 2=Suburban,0,3,0.0,2.0,0,
+Place_living,Where do you live?,0=Mess; 1=Hostel; 2=Parent's house; 3=Relative's house; 4=Rented house; 88=Others,0,6,0.0,88.0,0,
+Present_fami_Status,What is your present family status?,0=Stay alone; 1=With friends; 2=Nuclear family; 3=Joint family,0,4,0.0,3.0,0,
+Device_Mobile,On what gadgets do you use internet?,0=Yes; 1=No,0,5,0.0,11.0,0,"2.0, 3.0, 11.0"
+Device_Pad_Tablet,On what gadgets do you use internet?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Device_Laptop,On what gadgets do you use internet?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Device_Computer,On what gadgets do you use internet?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Source_int_Hotspot,What kind of Internet connection do you use?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Source_int_Bought_Wi_Fi,What kind of Internet connection do you use?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Source_int_Ins_Wi_Fi,What kind of Internet connection do you use?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Source_int_Mobile_data,What kind of Internet connection do you use?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Source_int_Others,What kind of Internet connection do you use?,0=Yes; 1=No,0,3,0.0,999.0,3,999.0
+Inter_net_type,Which is your internet connection network?,0=3g; 1=4g,0,5,0.0,7.9,0,"2.0, 3.0, 7.9"
+Dur_Inter_Use,Duration of internet use (Years/Months),0=Yes; 1=No,0,95,0.0,999.0,1,"1.1, 1.4, 1.5, 1.6, 1.9, 2.0, 2.1, 2.11, 2.2, 2.3"
+Purpose_Study,For what purpose do you use the Internet?,0=Yes; 1=No,0,5,0.0,6.0,0,"4.7, 5.0, 6.0"
+Purpose_Watch_sport,For what purpose do you use the Internet?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Purpose_Watch_news,For what purpose do you use the Internet?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Purpose_Entertain,For what purpose do you use the Internet?,0=Yes; 1=No,1,2,0.0,1.0,0,
+Purpose_Social_Connect,For what purpose do you use the Internet?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Purpose_Prof_reason,For what purpose do you use the Internet?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Purpose_Others,For what purpose do you use the Internet?,0=Yes; 1=No,1,7,0.0,999.0,4,"2.0, 3.2, 5.0, 7.2, 999.0"
+Duration_use_Social_media,How long have you been using social media?,,0,83,0.5,10.1,0,
+Daily_Internet_use,How long do you use the internet daily?,,0,23,1.0,500.0,0,
+Int_use_expenditure,How much do you spend per month on internet usage?,,0,48,0.0,2000.0,3,
+Reason_No_spe_reason,What is the main reason you use internet?,0=Yes; 1=No,0,5,0.0,999.0,1,"2.0, 4.0, 999.0"
+Reason_Update_news,What is the main reason you use internet?,0=Yes; 1=No,1,2,0.0,1.0,0,
+Reason_Social_com,What is the main reason you use internet?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Reason_Shop,What is the main reason you use internet?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Reason_Follow_celebrity,What is the main reason you use internet?,0=Yes; 1=No,0,2,0.0,1.0,0,
+Reason_Spe_page,What is the main reason you use internet?,0=Yes; 1=No,0,3,0.0,11.0,0,11.0
+Reason_get_Infor,What is the main reason you use internet?,0=Yes; 1=No,0,3,0.0,3.0,0,3.0
+Reason_Over_loneliness,What is the main reason you use internet?,,0,2,0.0,1.0,0,
+Others,What is the main reason you use internet?,0=Yes; 1=No,0,3,0.0,999.0,4,999.0
+Num_account,How many accounts do you have in total through social media?,,0,12,0.0,50.0,0,
+fake_ID,Do you have a fake ID,0=Yes; 1=No,0,2,0.0,1.0,0,
+Num_fake_ID,How many fake ID do you have?,,0,7,0.0,999.0,604,
+Time_Int_use,What time do you use the internet most?,0=Morning; 1=Noon; 2=Afternoon; 3=Evening; 4=Deep night; 5=Same all day,0,6,0.0,5.0,0,
+Cost_int_fin_situ,Has the cost of using internet affected your financial situation or vice versa?,0=Average; 1=Negative; 2=Positive,0,3,0.0,2.0,0,
+aca_per,Has internet usage affected your studies or academic performances or vice versa?,0=Average; 1=Negative; 2=Positive,0,3,0.0,2.0,0,
+friend_social_relation,Has internet usage affected your friendships or social relationships or vice versa?,0=Average; 1=Negative; 2=Positive,0,3,0.0,2.0,0,
+family_relation,Has internet usage affected your family relationships or vice versa?,0=Average; 1=Negative; 2=Positive,0,3,0.0,2.0,0,
+romantic_relation,Has internet usage affected your romantic relationships or vice versa?,0=Average; 1=Negative; 2=Positive,0,3,0.0,2.0,0,
+Fri_Soci_Media,How many friends do you have on social media?,,0,312,0.0,12000.0,0,
+Follow_S_M,How many followers do you have on social media?,,0,266,0.0,8892.0,5,
+Time_post_Day,How many times do you usually post on average per day?,,0,15,0.0,999.0,3,
+Num_R_P_Day,What is the average number of reactions to your posts you usually get per day?,,0,75,0.0,1516.0,3,
+measure_avoid_overuse_FB,What do you do to spend less time on the internet or get out of the internet?,0=no; 1=Yes,0,2,0.0,1.0,0,
+Sports_Exercise,What do you do to spend less time on the internet or get out of the internet?,0=no; 1=Yes,0,2,0.0,1.0,0,
+Play_Music,What do you do to spend less time on the internet or get out of the internet?,0=no; 1=Yes,0,2,0.0,1.0,0,
+Take_Pic,What do you do to spend less time on the internet or get out of the internet?,0=no; 1=Yes,0,3,0.0,3.0,0,3.0
+Hobbies,What do you do to spend less time on the internet or get out of the internet?,0=no; 1=Yes,0,3,0.0,2.0,0,2.0
+Travel_adventuring,What do you do to spend less time on the internet or get out of the internet?,0=no; 1=Yes,0,3,0.0,4.0,0,4.0
+Others_24,What do you do to spend less time on the internet or get out of the internet?,0=no; 1=Yes,0,5,0.0,999.0,4,"2.0, 3.0, 999.0"
+CIAS_1,I was told more than once that I spend too much time online,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,6,0.0,32.0,0,"0.0, 32.0"
+CIAS_2,I feel uneasy once I stop going online for a certain period of time,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+CIAS_3,I find that I have been spending longer and longer periods of time online,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,5,1.0,8.0,0,8.0
+CIAS_4,I feel restless and irritable when the Internet is disconnected or unavailable,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,5,0.0,4.0,0,0.0
+CIAS_5,I feel energized online,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,6,0.0,43.0,0,"0.0, 43.0"
+CIAS_6,I stay online for longer periods of time than intended,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+CIAS_7,"Although using the Internet has negetively affected my relationships, the amount of time I spend online has not decreased",1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+CIAS_8,"More than once, I have slept less than four hours due to being online",1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,5,0.0,4.0,0,0.0
+CIAS_9,I have increased substantially the amount of time I spend online,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,1,4,1.0,4.0,0,
+CIAS_10,I feel distressed or down when I stop using the Internet for a certain period of time,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,5,0.0,4.0,0,0.0
+CIAS_11,I fail to control the impluse to log on,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,1,4,1.0,4.0,0,
+CIAS_12,I get backaches or other physical discomfort from spending time surfing the net.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,1,5,0.0,4.0,0,0.0
+CIAS_13,I find myself going online instead of spending time with friends.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+CIAS_14,Going online is the first thought I have when I wake up each morning.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+CIAS_15,Going online has negetively affected my school work or job performance.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+CIAS_16,I feel like I am missing something if I don't go online for a certain period of time.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+CIAS_17,My interactions with family members have decreased as a result of Internet use.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,5,0.0,4.0,0,0.0
+CIAS_18,My recreational activities have decreased as a result of Internet use.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+CIAS_19,I fail to control the inpulse to go back online after logging off for other work.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,5,0.0,4.0,0,0.0
+CIAS_20,My life would be joyless without the Internet.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,5,0.0,4.0,0,0.0
+CIAS_21,Suffering the Internet has negetively affected my physical health.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+CIAS_22,I have tried to spend less time online but have been unsuccessful.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+CIAS_23,I make it a habit to sleep less so that more time can be spent online.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+CIAS_24,I need to spend an increasing amount of time online to achieve the same satisfaction as before,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+CIAS_25,I fail to have meals on time because of using the Internet.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,5,0.0,4.0,0,0.0
+CIAS_26,I feel tired during the day because of using the Internet late at night.,1=Does not match my experience at all; 2=Probably does not match my experience; 3=Probably matches my experience; 4=Definitely matches my experience,0,4,1.0,4.0,0,
+BFAS_1,1.Spent a lot of time thinking about Facebook or planned use of Facebook.,1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_2,2.Thought about how you could free more time to spend on Facebook.,1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,6,1.0,12.0,0,12.0
+BFAS_3,3.Thought a lot about what has happened on Facebook recently,1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_4,4.Spent more time on Facebook than initially intended,1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_5,5.Felt an urge to use Facebook more and more.,1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_6,6.Felt that you had to use Facebook more and more in order to get the same pleasure from it,1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_7,7.Used Facebook in order to forget about personal problems.,1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,6,1.0,11.0,0,11.0
+BFAS_8,"8.Used Facebook to reduce feelings of guilt, anxiety, helplessness and depression.",1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_9,9.Used Facebook in order to reduce restlessness.,1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_10,"10.Experienced that, others have told you to reduce your use of Facebook but not listened to them.",1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very Often,0,5,1.0,5.0,0,
+BFAS_11,11.Tried to cut down on the use of Facebook without success.,1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_12,"12.Decided to use Facebook less frequently, but not managed to do so.",1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_13,13.Become restless or troubled if you have been prohibited from using Facebook.,1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_14,14.Become irritable if you have been prohibited from using Facebook.,1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_15,"15.Felt bad if you, for different reasons, could not log on to Facebook for some time.",1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_16,16.Used Facebook so much that it has had a negative impact on your job/studies.,1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_17,"17.Given less priority to hobbies, leisure activities and exercise because of Facebook.",1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,5,1.0,5.0,0,
+BFAS_18,"18.Ignored your partner, family members or friends because of Facebook.",1=Very rarely; 2=Rarely; 3=Sometimes; 4=Often; 5=Very often,0,7,1.0,13.0,0,"11.0, 13.0"
+PSS_1,"In the last month, how often have you been upset because of something that happened unexpectedly.",0=Never; 1=Almost never; 2=Sometimes; 3=Fairly often; 4=Very often,0,6,0.0,5.0,0,5.0
+PSS_2,"In the last month, how often have you felt that you were unable to control the important things in your life?",0=Never; 1=Almost never; 2=Sometimes; 3=Fairly often; 4=Very often,0,6,0.0,11.0,0,11.0
+PSS_3,"In the last month, how often have you felt nervous and stressed?",0=Never; 1=Almost never; 2=Sometimes; 3=Fairly often; 4=Very often,0,6,0.0,5.0,0,5.0
+PSS_4,"In the last month, how often have you felt confident about your ability to handle your personal problems?",0=Never; 1=Almost never; 2=Sometimes; 3=Fairly often; 4=Very often,0,6,0.0,5.0,0,5.0
+PSS_5,"In the last month, how often have you felt that things were going your way?",0=Never; 1=Almost never; 2=Sometimes; 3=Fairly often; 4=Very often,0,6,0.0,5.0,0,5.0
+PSS_6,"In the last month, how often have you found that you could not cope with all the things that you had to do?",0=Never; 1=Almost never; 2=Sometimes; 3=Fairly often; 4=Very often,1,5,0.0,4.0,0,
+PSS_7,"In the last month, how often have you been able to control irritations in your life?",0=Never; 1=Almost never; 2=Sometimes; 3=Fairly often; 4=Very often,0,6,0.0,5.0,0,5.0
+PSS_8,"In the last month, how often have you felt that you were on top of things?",0=Never; 1=Almost never; 2=Sometimes; 3=Fairly often; 4=Very often,0,7,0.0,8.0,0,"5.0, 8.0"
+PSS_9,"In the last month, how often have you been angered because of things that happened that were outside of your control?",0=Never; 1=Almost never; 2=Sometimes; 3=Fairly often; 4=Very often,0,5,0.0,4.0,0,
+PSS_10,"In the last month, how often have you felt difficulties were piling up so high that you could not overcome them?",0=Never; 1=Almost never; 2=Sometimes; 3=Fairly often; 4=Very often,0,5,0.0,4.0,0,
+GAD_1,"Feeling nervous, anxious or on edge",0=Not at all sue; 1=Several days; 2=Over half the days; 3=Nearly every day,0,4,0.0,3.0,0,
+GAD_2,Not being able to stop or control worrying,0=Not at all sue; 1=Several days; 2=Over half the days; 3=Nearly every day,1,4,0.0,3.0,0,
+GAD_3,Worrying too much about different things,0=Not at all sue; 1=Several days; 2=Over half the days; 3=Nearly every day,1,5,0.0,4.0,0,4.0
+GAD_4,Trouble relaxing,0=Not at all sue; 1=Several days; 2=Over half the days; 3=Nearly every day,0,6,0.0,10.0,0,"4.0, 10.0"
+GAD_5,Being so restless that it's hard to sit still,0=Not at all sue; 1=Several days; 2=Over half the days; 3=Nearly every day,0,4,0.0,3.0,0,
+GAD_6,Becoming easily annoyed or irritable,0=Not at all sue; 1=Several days; 2=Over half the days; 3=Nearly every day,0,4,0.0,3.0,0,
+GAD_7,Feeling afraid as if something awful might happen,0=Not at all sue; 1=Several days; 2=Over half the days; 3=Nearly every day,0,4,0.0,3.0,0,
+PHQ_1,Little interest or pleasure in doing things,0=Not at al; 1=Several days; 2=Over half the days; 3=Nearly every day,0,4,0.0,3.0,0,
+PHQ_2,"Feeling down, depressed or hopeless",0=Not at al; 1=Several days; 2=Over half the days; 3=Nearly every day,0,4,0.0,3.0,0,
+PHQ_3,Trouble falling or staying asleep or sleeping too much,0=Not at al; 1=Several days; 2=Over half the days; 3=Nearly every day,0,4,0.0,3.0,0,
+PHQ_4,Feeling tired or having little energy,0=Not at al; 1=Several days; 2=Over half the days; 3=Nearly every day,0,4,0.0,3.0,0,
+PHQ_5,Poor appetite or overeating,0=Not at al; 1=Several days; 2=Over half the days; 3=Nearly every day,0,4,0.0,3.0,0,
+PHQ_6,Feeling bad about yourself or that you are a failure or have let yourself or family down,0=Not at al; 1=Several days; 2=Over half the days; 3=Nearly every day,1,4,0.0,3.0,0,
+PHQ_7,Trouble concentrating on things such as reading the newspaper or watching television,0=Not at al; 1=Several days; 2=Over half the days; 3=Nearly every day,0,5,0.0,4.0,0,4.0
+PHQ_8,Moving or speaking so slowly that other people could have noticed. Or the opposite being so fidgety or restless that you have been moving around a lot more than usual,0=Not at al; 1=Several days; 2=Over half the days; 3=Nearly every day,0,4,0.0,3.0,0,
+PHQ_9,Thoughts that you would be better off dead or of hurting yourself.,0=Not at al; 1=Several days; 2=Over half the days; 3=Nearly every day,0,4,0.0,3.0,0,
+Q1,"The past month, when have you gone to bed at night?",,0,27,1.0,12.5,0,
+Q2,"During the past month, how long (in minutes) has it usually taken to fall asleep each night?",,0,26,0.0,200.0,0,
+Q3,"During the past month, when have you usually gotten up in the morning?",,0,27,1.0,12.0,0,
+Q4a,"During the past month, how many hours of actual sleep did you get at night?",,0,20,3.0,12.0,0,
+Q4b,,,0,32,3.0,13.0,0,
+Q5a,Cannot get to sleep within 30 minutes,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,0,5,0.0,6.0,0,6.0
+Q5b,Wake up in the middle of the night or early morning,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,0,4,0.0,3.0,0,
+Q5c,Have to get up to use the bathroom,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,0,4,0.0,3.0,0,
+Q5d,Cannot breathe comfortably,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,0,4,0.0,3.0,0,
+Q5e,Cough or snore loudly,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,0,5,0.0,4.0,0,4.0
+Q5f,Feel too cold,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,0,4,0.0,3.0,0,
+Q5g,Feel too hot,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,0,5,0.0,4.0,0,4.0
+Q5h,Have pain,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,0,4,0.0,3.0,0,
+Q5i,Had bad dreams,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,0,5,0.0,4.0,0,4.0
+Q5j,,,0,4,0.0,3.0,0,
+Q6,"During the past month, how would you rate your sleep quality overall?",0=Very good; 1=Fairly good; 2=Fairly bad; 3=Very bad,1,4,0.0,3.0,0,
+Q7,"During the past month, how often have you taken medicine (prescribed or over the counter) to help you sleep?",0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,1,5,0.0,4.0,0,4.0
+Q8,"During the past month, how often have you had trouble staying awake while driving, eating meals or engaging in social activity?",0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or moreb times a week,1,5,0.0,4.0,0,4.0
+Q9,"During the past month, how much of a problem has it been for you to keep up enough enthusiasm to get things done?",0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,1,5,0.0,4.0,0,4.0
+Q10a,Loud snoring,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,1,5,0.0,999.0,82,999.0
+Q10b,Long pauses between breaths while asleep,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,1,5,0.0,999.0,82,999.0
+Q10c,Legs twitching or jerking while you sleep,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,1,5,0.0,999.0,82,999.0
+Q10d,Episodes of disorientation or confusion during sleep,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,1,5,0.0,999.0,82,999.0
+Q10e,Other restlessness while you sleep,,0,7,,Shouting,0,
+PSQIDISTB,,,0,21,0.0,22.0,0,
+PSQILATEN,,,0,8,0.0,7.0,0,
+tmphse,,,2,95,0.0,175.0,0,
+Q2NEW,,,0,4,0.0,3.0,0,
+PSQIDURAT,DURATION OF SLEEP,0=IF Q4 > 7 (Better); 1=IF Q4 < 7 and => 6; 2=IF Q4 < 6 and => 5; 3=IF Q4 < 5 (Worse),0,4,0.0,3.0,0,
+PSQIDISTB_cat,SLEEP DISTURBANCE,0=0 (Better); 1=>=1 and <=9; 2=>9 and <=18; 3=>18 (Worse),0,3,0.0,2.0,0,
+PSQILATEN_CAT,SLEEP LATENCY,0=0 (Better); 1=>=1 and <=2; 2=>=3 and <=4; 3=>=5 and <=6 (Worse),0,4,0.0,3.0,0,
+PSQIDAYDYS,DAY DYSFUNCTION DUE TO SLEEPINESS,0=0 (Better); 1=>=1 and <=2; 2=>=3 and <=4; 3=>=5 and <=6 (worse),0,4,0.0,3.0,0,
+PSQIHSE,SLEEP EFFICIENCY,0=0 (Better); 1=>=1 and <=2; 2=>=3 and <=4; 3=>=5 and <=6 (worse),0,3,0.0,2.0,0,
+PSQISLPQUAL,OVERALL SLEEP QUALITY,0=Very good; 1=Fairly good; 2=Fairly bad; 3=Very bad,0,4,0.0,3.0,0,
+PSQIMEDS,NEED MEDS TO SLEEP,0=Not during the past month; 1=Less than once a week; 2=Once or twice a week; 3=Three or more times a week,0,4,0.0,3.0,0,
+CIAS_Total_Score,,,0,72,25.0,101.0,0,
+PHQ_9_total_score,,,0,25,0.0,25.0,0,
+GAD_total_score,,,0,22,0.0,21.0,0,
+PSS_total_score,,,0,31,6.0,37.0,0,
+Bergen_score_18,,,0,57,18.0,76.0,0,
+CIAS_category,Intrernet addiction,0=No addiction (<64); 1=Internet addiction (=>64),0,2,0.0,1.0,0,
+Facebook_4addiction,,,0,2,0.0,1.0,0,
+Facebook_6_addiction,,,0,2,0.0,1.0,0,
+Bergen_avg_addiction_4,,,0,2,0.0,1.0,0,
+GAD_anxiety_cat,anxiety category,0=minimal; 1=mild; 2=moderate; 3=severe,0,4,0.0,3.0,0,
+PHQ_9_depression_cat,depression category,0=no; 1=mild; 2=moderate; 3=moderately severe; 4=severe,0,5,0.0,4.0,0,
+Depression_category,<10 and =>10,0=Depression; 1=No depression,0,2,0.0,1.0,0,
+PSS_category,perceived stress category,0=(0-13) low perceived stress; 1=(14-26) Moderate perceived stress; 2=(27-40) High perceived stress,0,3,0.0,2.0,0,
+Sleep_qual_cat,,0=good sleep; 1=poor sleep,0,2,0.0,1.0,0,
+salience_total_score,,,0,13,3.0,17.0,0,
+tolerance_total_score,,,0,13,3.0,15.0,0,
+mood_modification_total_score,,,0,13,3.0,15.0,0,
+relapse_total_score,,,0,13,3.0,15.0,0,
+withdrawal_total_score,,,0,13,3.0,15.0,0,
+conflict_total_score,,,0,13,3.0,18.0,0,
+SA,1.Spent a lot of time thinking about Facebook or planned use of Facebook.,0=no; 1=yes,0,2,0.0,1.0,0,
+TOL,4.Spent more time on Facebook than initially intended,0=no; 1=yes,0,2,0.0,1.0,0,
+MOOD,9.Used Facebook in order to reduce restlessness.,0=no; 1=yes,0,2,0.0,1.0,0,
+RELA,"10.Experienced that, others have told you to reduce your use of Facebook but not listened to them.",0=no; 1=yes,0,2,0.0,1.0,0,
+WIT,13.Become restless or troubled if you have been prohibited from using Facebook.,0=no; 1=yes,0,2,0.0,1.0,0,
+CON,16.Used Facebook so much that it has had a negative impact on your job/studies.,0=no; 1=yes,0,2,0.0,1.0,0,
+BFAS_sum_six,,,0,23,6.0,30.0,0,
+FA_4_CFA,,,0,2,0.0,1.0,0,

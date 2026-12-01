@@ -1,0 +1,16 @@
+﻿scale,n_items,n_complete,cronbach_alpha,mcdonald_omega
+BFAS-18 (total),18,716,0.908,0.908
+BFAS-6 (component items),6,720,0.783,0.784
+BFAS salience (3 items),3,719,0.665,0.68
+BFAS tolerance (3 items),3,720,0.717,0.72
+BFAS mood_modification (3 items),3,719,0.826,0.83
+BFAS relapse (3 items),3,720,0.823,0.827
+BFAS withdrawal (3 items),3,720,0.77,0.783
+BFAS conflict (3 items),3,718,0.733,0.737
+CIAS-26,26,704,0.912,0.913
+PHQ-9,9,717,0.789,0.79
+GAD-7,7,713,0.811,0.812
+PSS-10 (reverse-scored),10,711,0.579,0.649
+PSS helplessness (6 negative items),6,716,0.808,0.808
+PSS self-efficacy (4 positive items),4,714,-0.22,0.219
+PSQI (7 components),7,651,0.477,0.496

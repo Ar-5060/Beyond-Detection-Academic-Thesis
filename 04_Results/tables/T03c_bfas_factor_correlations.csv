@@ -1,0 +1,7 @@
+﻿,salience,tolerance,mood_modification,relapse,withdrawal,conflict
+salience,1.0,0.764,0.492,0.587,0.673,0.545
+tolerance,0.764,1.0,0.56,0.755,0.634,0.717
+mood_modification,0.492,0.56,1.0,0.434,0.568,0.591
+relapse,0.587,0.755,0.434,1.0,0.669,0.841
+withdrawal,0.673,0.634,0.568,0.669,1.0,0.689
+conflict,0.545,0.717,0.591,0.841,0.689,1.0

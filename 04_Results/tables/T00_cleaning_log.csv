@@ -1,0 +1,74 @@
+﻿variable,rule,n_values_changed,reason
+Age,999 -> NaN,5,999 = missing / not applicable code
+Avg_mon_Income,999 -> NaN,2,999 = missing / not applicable code
+Source_Personal_Income,999 -> NaN,530,999 = missing / not applicable code
+Amount_earn,999 -> NaN,544,999 = missing / not applicable code
+Edu_Spouse,999 -> NaN,689,999 = missing / not applicable code
+Occ_Spouse,999 -> NaN,692,999 = missing / not applicable code
+Spouse_Income,999 -> NaN,700,999 = missing / not applicable code
+Source_int_Others,999 -> NaN,3,999 = missing / not applicable code
+Dur_Inter_Use,999 -> NaN,1,999 = missing / not applicable code
+Purpose_Others,999 -> NaN,4,999 = missing / not applicable code
+Int_use_expenditure,999 -> NaN,3,999 = missing / not applicable code
+Reason_No_spe_reason,999 -> NaN,1,999 = missing / not applicable code
+Others,999 -> NaN,4,999 = missing / not applicable code
+Num_fake_ID,999 -> NaN,604,999 = missing / not applicable code
+Follow_S_M,999 -> NaN,5,999 = missing / not applicable code
+Time_post_Day,999 -> NaN,3,999 = missing / not applicable code
+Num_R_P_Day,999 -> NaN,3,999 = missing / not applicable code
+Others_24,999 -> NaN,4,999 = missing / not applicable code
+Q10a,999 -> NaN,82,999 = missing / not applicable code
+Q10b,999 -> NaN,82,999 = missing / not applicable code
+Q10c,999 -> NaN,82,999 = missing / not applicable code
+Q10d,999 -> NaN,82,999 = missing / not applicable code
+Q10e,dropped,0,"free-text field, not analysable"
+BFAS_2,outside 1-5 -> NaN,1,invalid response code(s) [12.0]
+BFAS_7,outside 1-5 -> NaN,1,invalid response code(s) [11.0]
+BFAS_18,outside 1-5 -> NaN,2,"invalid response code(s) [11.0, 13.0]"
+CIAS_1,outside 1-4 -> NaN,8,"invalid response code(s) [0.0, 32.0]"
+CIAS_3,outside 1-4 -> NaN,1,invalid response code(s) [8.0]
+CIAS_4,outside 1-4 -> NaN,1,invalid response code(s) [0.0]
+CIAS_5,outside 1-4 -> NaN,2,"invalid response code(s) [0.0, 43.0]"
+CIAS_8,outside 1-4 -> NaN,1,invalid response code(s) [0.0]
+CIAS_10,outside 1-4 -> NaN,1,invalid response code(s) [0.0]
+CIAS_12,outside 1-4 -> NaN,1,invalid response code(s) [0.0]
+CIAS_17,outside 1-4 -> NaN,1,invalid response code(s) [0.0]
+CIAS_19,outside 1-4 -> NaN,1,invalid response code(s) [0.0]
+CIAS_20,outside 1-4 -> NaN,1,invalid response code(s) [0.0]
+CIAS_25,outside 1-4 -> NaN,1,invalid response code(s) [0.0]
+PSS_1,outside 0-4 -> NaN,1,invalid response code(s) [5.0]
+PSS_2,outside 0-4 -> NaN,1,invalid response code(s) [11.0]
+PSS_3,outside 0-4 -> NaN,1,invalid response code(s) [5.0]
+PSS_4,outside 0-4 -> NaN,3,invalid response code(s) [5.0]
+PSS_5,outside 0-4 -> NaN,1,invalid response code(s) [5.0]
+PSS_7,outside 0-4 -> NaN,1,invalid response code(s) [5.0]
+PSS_8,outside 0-4 -> NaN,4,"invalid response code(s) [5.0, 8.0]"
+GAD_3,outside 0-3 -> NaN,3,invalid response code(s) [4.0]
+GAD_4,outside 0-3 -> NaN,2,"invalid response code(s) [4.0, 10.0]"
+PHQ_7,outside 0-3 -> NaN,2,invalid response code(s) [4.0]
+Q5a,outside 0-3 -> NaN,1,invalid response code(s) [6.0]
+Q5e,outside 0-3 -> NaN,1,invalid response code(s) [4.0]
+Q5g,outside 0-3 -> NaN,1,invalid response code(s) [4.0]
+Q5i,outside 0-3 -> NaN,1,invalid response code(s) [4.0]
+Q7,outside 0-3 -> NaN,26,invalid response code(s) [4.0]
+Q8,outside 0-3 -> NaN,25,invalid response code(s) [4.0]
+Q9,outside 0-3 -> NaN,17,invalid response code(s) [4.0]
+Q7,1-4 coding -> 0-3 (value - 1); 0 -> NaN,719,scale stored as 1-4 (see comment); 33 stray 0 codes set to NaN
+Q8,1-4 coding -> 0-3 (value - 1); 0 -> NaN,719,scale stored as 1-4 (see comment); 26 stray 0 codes set to NaN
+Q9,1-4 coding -> 0-3 (value - 1); 0 -> NaN,719,scale stored as 1-4 (see comment); 36 stray 0 codes set to NaN
+Device_Mobile,"not in {0,1} -> NaN",6,"unlabelled code(s) [2.0, 3.0, 11.0]"
+Purpose_Study,"not in {0,1} -> NaN",3,"unlabelled code(s) [4.7, 5.0, 6.0]"
+Reason_No_spe_reason,"not in {0,1} -> NaN",3,"unlabelled code(s) [2.0, 4.0]"
+Reason_Spe_page,"not in {0,1} -> NaN",1,unlabelled code(s) [11.0]
+Reason_get_Infor,"not in {0,1} -> NaN",1,unlabelled code(s) [3.0]
+Take_Pic,"not in {0,1} -> NaN",1,unlabelled code(s) [3.0]
+Hobbies,"not in {0,1} -> NaN",1,unlabelled code(s) [2.0]
+Travel_adventuring,"not in {0,1} -> NaN",1,unlabelled code(s) [4.0]
+all yes/no columns,kept as stored (1 = Yes),0,skip-logic evidence in T00_yes_no_coding_evidence.csv
+Inter_net_type,"not in {0,1} -> NaN",4,"unlabelled codes (2, 3, 7.9)"
+Daily_Internet_use,implausible -> NaN,2,> 24 hours per day is impossible
+Num_account,implausible -> NaN,1,> 20 social media accounts implausible (value 50)
+Time_post_Day,implausible -> NaN,3,"> 50 posts per day implausible (100, 200)"
+Place_living,implausible -> NaN,1,'Others' (n=1) - too rare to model
+Religion,implausible -> NaN,1,'Others' (n=1)
+psqi_global,prorated when exactly one component missing,50,usually sleep efficiency when bed/wake times could not be parsed

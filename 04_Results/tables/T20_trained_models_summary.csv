@@ -1,0 +1,5 @@
+﻿model,file,best_params,cv5_ROC_AUC_tuning,nested_cv_ROC_AUC_report_this,apparent_ROC_AUC_on_training_data_do_not_report,recommended
+L1 logistic regression,07_Trained_Models/l1_logistic_regression.joblib,"{""C"": 0.1}",0.789,0.782 (0.006),0.825,False
+Random forest,07_Trained_Models/random_forest.joblib,"{""max_depth"": null, ""min_samples_leaf"": 1}",0.805,0.804 (0.014),1.0,True
+XGBoost,07_Trained_Models/xgboost.joblib,"{""max_depth"": 2, ""min_child_weight"": 1, ""n_estimators"": 300}",0.795,0.787 (0.009),0.951,False
+SVM (RBF),07_Trained_Models/svm_rbf_calibrated.joblib,"{""C"": 0.3, ""gamma"": ""scale""}",0.8,0.792 (0.007),0.916,False

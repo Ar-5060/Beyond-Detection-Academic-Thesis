@@ -1,0 +1,6 @@
+﻿profile_id,profile_name,n,share_pct,avg_posterior,SA_z,SA_raw_mean,TOL_z,TOL_raw_mean,MOOD_z,MOOD_raw_mean,RELA_z,RELA_raw_mean,WIT_z,WIT_raw_mean,CON_z,CON_raw_mean
+1,Low-risk casual users,133,18.5,0.874,-0.86,1.26,-1.14,1.32,-0.86,1.28,-1.02,1.28,-0.88,1.18,-1.06,1.23
+2,Moderate users,302,41.9,0.844,-0.27,1.78,-0.2,2.22,-0.17,2.0,-0.37,2.01,-0.34,1.69,-0.29,2.0
+3,"Preoccupied users (high salience, low conflict)",53,7.4,0.808,1.26,3.14,0.55,2.95,0.28,2.43,0.13,2.53,0.37,2.3,-0.19,2.04
+4,Compulsive-conflict users (relapse and conflict),162,22.5,0.873,0.04,2.01,0.53,2.88,0.43,2.55,0.88,3.39,0.47,2.39,0.93,3.11
+5,Pervasive high-risk users,70,9.7,0.911,1.62,3.31,1.39,3.62,1.17,3.24,1.42,3.86,1.75,3.52,1.32,3.47

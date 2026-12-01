@@ -1,0 +1,102 @@
+{
+  "model": "Latent profile analysis, EEI (equal variances, zero covariances)",
+  "indicators_in_order": [
+    "bfas_salience_mean",
+    "bfas_tolerance_mean",
+    "bfas_mood_modification_mean",
+    "bfas_relapse_mean",
+    "bfas_withdrawal_mean",
+    "bfas_conflict_mean"
+  ],
+  "standardise_with": {
+    "mean": [
+      1.983565,
+      2.391204,
+      2.142593,
+      2.403704,
+      1.976852,
+      2.255787
+    ],
+    "sd": [
+      0.803686,
+      0.889696,
+      0.93955,
+      1.0535,
+      0.87211,
+      0.916017
+    ]
+  },
+  "profile_ids_in_order": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "profile_names": {
+    "1": "Low-risk casual users",
+    "2": "Moderate users",
+    "3": "Preoccupied users (high salience, low conflict)",
+    "4": "Compulsive-conflict users (relapse and conflict)",
+    "5": "Pervasive high-risk users"
+  },
+  "means_z": [
+    [
+      -0.864703,
+      -1.136536,
+      -0.863853,
+      -1.0201,
+      -0.878574,
+      -1.063697
+    ],
+    [
+      -0.27164,
+      -0.204502,
+      -0.166547,
+      -0.372574,
+      -0.339255,
+      -0.287828
+    ],
+    [
+      1.257401,
+      0.545754,
+      0.276747,
+      0.126215,
+      0.366305,
+      -0.186119
+    ],
+    [
+      0.039172,
+      0.528028,
+      0.430042,
+      0.878052,
+      0.467818,
+      0.931486
+    ],
+    [
+      1.622291,
+      1.394508,
+      1.169185,
+      1.420337,
+      1.751145,
+      1.321063
+    ]
+  ],
+  "shared_variances_z": [
+    0.43704,
+    0.46176,
+    0.667872,
+    0.378369,
+    0.455559,
+    0.385048
+  ],
+  "weights": [
+    0.192561,
+    0.396693,
+    0.089694,
+    0.226993,
+    0.09406
+  ],
+  "agreement_with_thesis_labels": 1.0,
+  "how_to_assign": "z = (x - mean) / sd; log p_k = log w_k + sum_j log N(z_j | mu_kj, var_j); profile = argmax_k p_k (see 02_Code/predict_new_students.py)"
+}

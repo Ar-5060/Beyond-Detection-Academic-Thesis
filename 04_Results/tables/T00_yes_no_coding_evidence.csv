@@ -1,0 +1,4 @@
+﻿check,code0_share_not_applicable,code1_share_not_applicable,conclusion
+fake_ID vs Num_fake_ID,0.9548387096774194,0.12,"stored coding is 1 = Yes, 0 = No (codebook label '0=Yes;1=No' is reversed); values kept, NOT flipped"
+Personal_Income vs Amount_earn,0.9815837937384899,0.062146892655367235,"stored coding is 1 = Yes, 0 = No (codebook label '0=Yes;1=No' is reversed); values kept, NOT flipped"
+Device_Mobile share coded 1 (=Yes if 1=Yes),,0.9458333333333333,"stored coding is 1 = Yes, 0 = No (codebook label '0=Yes;1=No' is reversed); values kept, NOT flipped"

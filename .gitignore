@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated outputs can be re-created with `python 02_Code/run_all.py`.
+# Un-comment the next lines if you do NOT want results in git.
+# 01_Data/processed/
+# 03_Experiments/run_log.txt
+
+# Raw data: check the data licence before pushing to a public repository.
+# 01_Data/raw/

@@ -1,0 +1,99 @@
+﻿variable,description,used_as_ML_feature,feature_type
+respondent_id,Row number in the original file (1-720),False,
+age,Age in years (999 -> missing),True,non-modifiable (demographic/context)
+sex_female,"1 = female, 0 = male",True,non-modifiable (demographic/context)
+cohort_seniority,Admission session ranked: 1 = 2020-21 (newest) ... 6 = 2015-16,True,non-modifiable (demographic/context)
+religion_islam,1 = Islam,True,non-modifiable (demographic/context)
+residence_urban,1 = urban home area,True,non-modifiable (demographic/context)
+residence_suburban,1 = suburban home area,True,non-modifiable (demographic/context)
+lives_in_hostel,1 = lives in hostel,True,non-modifiable (demographic/context)
+lives_with_parents,1 = lives in parents' house,True,non-modifiable (demographic/context)
+lives_alone,1 = stays alone,True,non-modifiable (demographic/context)
+log_family_income,log10 monthly family income (BDT),True,non-modifiable (demographic/context)
+has_personal_income,1 = has personal income,True,non-modifiable (demographic/context)
+married,1 = married,True,non-modifiable (demographic/context)
+daily_internet_hours,Hours of internet use per day (>24 -> missing),True,modifiable: usage behaviour
+years_on_social_media,Years using social media,True,non-modifiable (demographic/context)
+internet_spend_bdt_month,Monthly internet spending (BDT),True,modifiable: usage behaviour
+n_social_accounts,Number of social media accounts (>20 -> missing),True,modifiable: usage behaviour
+has_fake_id,1 = has a fake ID,True,modifiable: usage behaviour
+peak_use_deep_night,1 = uses internet most in deep night,True,modifiable: usage behaviour
+peak_use_evening,1 = most in evening,True,modifiable: usage behaviour
+peak_use_all_day,1 = same all day,True,modifiable: usage behaviour
+log_fb_friends,log10(friends + 1),True,modifiable: usage behaviour
+log_followers,log10(followers + 1),True,modifiable: usage behaviour
+log_posts_per_day,log10(posts per day + 1) (>50 -> missing),True,modifiable: usage behaviour
+log_reactions_per_day,log10(reactions per day + 1),True,modifiable: usage behaviour
+network_4g,"1 = 4G, 0 = 3G",True,non-modifiable (demographic/context)
+device_laptop,1 = uses laptop,True,non-modifiable (demographic/context)
+device_desktop,1 = uses desktop computer,True,non-modifiable (demographic/context)
+device_tablet,1 = uses tablet,True,non-modifiable (demographic/context)
+tries_to_limit_use,1 = takes measures to avoid Facebook overuse,True,modifiable: usage behaviour
+bfas_total,BFAS-18 total (18-90),False,
+bfas6_total,Sum of the 6 component items (6-30),False,
+cias_total,CIAS-26 total (26-104),False,
+phq9_total,PHQ-9 total (0-27),True,modifiable: psychological / sleep
+gad7_total,GAD-7 total (0-21),True,modifiable: psychological / sleep
+pss10_total,"PSS-10 total with items 4,5,7,8 reverse-scored (0-40)",False,
+pss_helplessness,"PSS perceived helplessness, items 1,2,3,6,9,10 (0-24)",True,modifiable: psychological / sleep
+pss_low_self_efficacy,"PSS items 4,5,7,8 reversed (0-16)",False,
+psqi_global,"PSQI global score (0-21), > 5 = poor sleep",True,modifiable: psychological / sleep
+sleep_hours,"Reported hours of actual sleep (Q4a, h.mm converted)",True,modifiable: psychological / sleep
+time_in_bed_hours,Wake time minus bedtime,False,
+bedtime_hours_after_9pm,Usual bedtime in hours after 21:00 (e.g. 3 = midnight),True,modifiable: psychological / sleep
+n_components_endorsed,Number of BFAS components endorsed (0-6),False,
+label_polythetic,PRIMARY label: >= 4 of 6 components endorsed,False,
+label_monothetic,All 6 components endorsed,False,
+label_component_mean,>= 4 of 6 component means >= 3,False,
+profile_id,Latent profile (1 = lowest severity),False,
+profile_name,Rule-based profile name,False,
+profile_max_post,Highest posterior probability,False,
+bfas_salience_mean,Mean of the 3 BFAS salience items (1-5); LPA indicator,False,
+bfas_tolerance_mean,Mean of the 3 BFAS tolerance items (1-5); LPA indicator,False,
+bfas_mood_modification_mean,Mean of the 3 BFAS mood_modification items (1-5); LPA indicator,False,
+bfas_relapse_mean,Mean of the 3 BFAS relapse items (1-5); LPA indicator,False,
+bfas_withdrawal_mean,Mean of the 3 BFAS withdrawal items (1-5); LPA indicator,False,
+bfas_conflict_mean,Mean of the 3 BFAS conflict items (1-5); LPA indicator,False,
+bfas6_SA,BFAS item 1 (representative SA item),False,
+endorse_SA,1 = BFAS item 1 >= 3,False,
+bfas6_TOL,BFAS item 4 (representative TOL item),False,
+endorse_TOL,1 = BFAS item 4 >= 3,False,
+bfas6_MOOD,BFAS item 9 (representative MOOD item),False,
+endorse_MOOD,1 = BFAS item 9 >= 3,False,
+bfas6_RELA,BFAS item 10 (representative RELA item),False,
+endorse_RELA,1 = BFAS item 10 >= 3,False,
+bfas6_WIT,BFAS item 13 (representative WIT item),False,
+endorse_WIT,1 = BFAS item 13 >= 3,False,
+bfas6_CON,BFAS item 16 (representative CON item),False,
+endorse_CON,1 = BFAS item 16 >= 3,False,
+purpose_study,1 = yes (study),True,modifiable: motive for use
+purpose_sports,1 = yes (sports),True,modifiable: motive for use
+purpose_news,1 = yes (news),True,modifiable: motive for use
+purpose_entertainment,1 = yes (entertainment),True,modifiable: motive for use
+purpose_social_connection,1 = yes (social connection),True,modifiable: motive for use
+purpose_professional,1 = yes (professional),True,modifiable: motive for use
+reason_no_specific,1 = yes (no specific),True,modifiable: motive for use
+reason_news_updates,1 = yes (news updates),True,modifiable: motive for use
+reason_communication,1 = yes (communication),True,modifiable: motive for use
+reason_shopping,1 = yes (shopping),True,modifiable: motive for use
+reason_follow_celebrity,1 = yes (follow celebrity),True,modifiable: motive for use
+reason_special_pages,1 = yes (special pages),True,modifiable: motive for use
+reason_information,1 = yes (information),True,modifiable: motive for use
+reason_overcome_loneliness,1 = yes (overcome loneliness),True,modifiable: motive for use
+offline_sports_exercise,1 = yes (sports exercise),True,modifiable: usage behaviour
+offline_music,1 = yes (music),True,modifiable: usage behaviour
+offline_photography,1 = yes (photography),True,modifiable: usage behaviour
+offline_hobbies,1 = yes (hobbies),True,modifiable: usage behaviour
+offline_travel,1 = yes (travel),True,modifiable: usage behaviour
+impact_academic_negative,1 = internet use perceived to affect this area negatively,False,
+impact_friendship_negative,1 = internet use perceived to affect this area negatively,False,
+impact_family_negative,1 = internet use perceived to affect this area negatively,False,
+impact_romantic_negative,1 = internet use perceived to affect this area negatively,False,
+impact_finances_negative,1 = internet use perceived to affect this area negatively,False,
+psqi_c1_quality,PSQI C1 subjective quality,False,
+psqi_c2_latency,PSQI C2 latency,False,
+psqi_c3_duration,PSQI C3 duration (>=7 h = 0),False,
+psqi_c4_efficiency,PSQI C4 habitual efficiency,False,
+psqi_c5_disturbance,PSQI C5 disturbances,False,
+psqi_c6_medication,PSQI C6 medication,False,
+psqi_c7_daytime,PSQI C7 daytime dysfunction,False,

@@ -1,0 +1,4 @@
+﻿label,rule,n_positive,n,prevalence_pct,ci95_low,ci95_high
+label_polythetic,Polythetic: >=3 on >=4 of 6 component items (PRIMARY),212,720,29.4,26.2,32.9
+label_monothetic,Monothetic: >=3 on all 6 component items,50,720,6.9,5.3,9.0
+label_component_mean,Component-mean: >=4 of 6 component means >=3 (18 items),100,720,13.9,11.6,16.6

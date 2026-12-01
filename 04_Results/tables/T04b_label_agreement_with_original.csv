@@ -1,0 +1,13 @@
+﻿recomputed_label,original_column,n_recomputed_pos,n_original_pos,agreement
+label_polythetic,FA_4_CFA,212,212,1.0
+label_polythetic,Facebook_4addiction,212,208,0.856
+label_polythetic,Facebook_6_addiction,212,46,0.769
+label_polythetic,Bergen_avg_addiction_4,212,100,0.828
+label_monothetic,FA_4_CFA,50,212,0.775
+label_monothetic,Facebook_4addiction,50,208,0.781
+label_monothetic,Facebook_6_addiction,50,46,0.964
+label_monothetic,Bergen_avg_addiction_4,50,100,0.906
+label_component_mean,FA_4_CFA,100,212,0.828
+label_component_mean,Facebook_4addiction,100,208,0.833
+label_component_mean,Facebook_6_addiction,100,46,0.914
+label_component_mean,Bergen_avg_addiction_4,100,100,1.0

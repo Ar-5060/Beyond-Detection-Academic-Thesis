@@ -1,0 +1,21 @@
+﻿variable,type,n,mean_or_n,sd_or_pct,median,IQR,missing
+age,continuous,715,21.07,1.29,21.0,20.0-22.0,5
+daily_internet_hours,continuous,718,5.48,2.63,5.0,4.0-7.0,2
+years_on_social_media,continuous,720,4.59,1.86,4.55,3.0-5.8,0
+n_social_accounts,continuous,719,3.2,1.92,3.0,2.0-4.0,1
+internet_spend_bdt_month,continuous,717,494.59,265.76,500.0,300.0-600.0,3
+sleep_hours,continuous,720,6.44,1.28,6.0,6.0-7.0,0
+bfas_total,continuous,720,39.46,12.5,38.0,31.0-48.0,0
+cias_total,continuous,720,56.3,14.64,56.0,46.0-66.0,0
+phq9_total,continuous,720,7.57,4.88,7.0,4.0-10.0,0
+gad7_total,continuous,720,6.83,4.57,6.0,3.0-10.0,0
+pss10_total,continuous,720,18.82,5.24,19.0,16.0-22.0,0
+psqi_global,continuous,701,6.54,2.6,6.0,5.0-8.0,19
+sex_female,binary (1 = yes),719,399.0,55.5,,,1
+residence_urban,binary (1 = yes),720,457.0,63.5,,,0
+lives_in_hostel,binary (1 = yes),719,462.0,64.3,,,1
+has_personal_income,binary (1 = yes),720,177.0,24.6,,,0
+has_fake_id,binary (1 = yes),720,100.0,13.9,,,0
+peak_use_deep_night,binary (1 = yes),720,137.0,19.0,,,0
+reason_overcome_loneliness,binary (1 = yes),720,380.0,52.8,,,0
+tries_to_limit_use,binary (1 = yes),720,250.0,34.7,,,0

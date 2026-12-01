@@ -1,0 +1,119 @@
+{
+  "thesis": "Beyond Detection: Behavioral Phenotyping of Problematic Social Media Use Among Bangladeshi Students Using Explainable ML and Intervention Mapping",
+  "training_data": "Karim et al. (2023), n = 720 medical students (01_Data/processed/karim2022_with_profiles.csv)",
+  "target": "label_polythetic: BFAS score >= 3 on at least 4 of the 6 component items (1 = problematic)",
+  "n_train": 720,
+  "n_positive": 212,
+  "prevalence": 0.2944,
+  "features_in_order": [
+    "age",
+    "sex_female",
+    "cohort_seniority",
+    "religion_islam",
+    "residence_urban",
+    "residence_suburban",
+    "lives_in_hostel",
+    "lives_with_parents",
+    "lives_alone",
+    "log_family_income",
+    "has_personal_income",
+    "married",
+    "daily_internet_hours",
+    "years_on_social_media",
+    "internet_spend_bdt_month",
+    "n_social_accounts",
+    "has_fake_id",
+    "peak_use_deep_night",
+    "peak_use_evening",
+    "peak_use_all_day",
+    "log_fb_friends",
+    "log_followers",
+    "log_posts_per_day",
+    "log_reactions_per_day",
+    "network_4g",
+    "device_laptop",
+    "device_desktop",
+    "device_tablet",
+    "purpose_study",
+    "purpose_sports",
+    "purpose_news",
+    "purpose_entertainment",
+    "purpose_social_connection",
+    "purpose_professional",
+    "reason_no_specific",
+    "reason_news_updates",
+    "reason_communication",
+    "reason_shopping",
+    "reason_follow_celebrity",
+    "reason_special_pages",
+    "reason_information",
+    "reason_overcome_loneliness",
+    "tries_to_limit_use",
+    "offline_sports_exercise",
+    "offline_music",
+    "offline_photography",
+    "offline_hobbies",
+    "offline_travel",
+    "phq9_total",
+    "gad7_total",
+    "pss_helplessness",
+    "psqi_global",
+    "sleep_hours",
+    "bedtime_hours_after_9pm"
+  ],
+  "missing_values": "allowed (median imputation is inside every pipeline)",
+  "recommended_model": "Random forest",
+  "thresholds": {
+    "default": 0.5,
+    "screening (= training prevalence)": 0.294,
+    "note": "At 0.294 the random forest had sensitivity 0.805 / specificity 0.663 in nested CV."
+  },
+  "models": {
+    "L1 logistic regression": {
+      "file": "l1_logistic_regression.joblib",
+      "best_params": {
+        "C": 0.1
+      },
+      "cv5_roc_auc_used_for_tuning": 0.7889,
+      "nested_cv_roc_auc (report this)": "0.782 (0.006)"
+    },
+    "Random forest": {
+      "file": "random_forest.joblib",
+      "best_params": {
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "cv5_roc_auc_used_for_tuning": 0.8046,
+      "nested_cv_roc_auc (report this)": "0.804 (0.014)"
+    },
+    "XGBoost": {
+      "file": "xgboost.joblib",
+      "best_params": {
+        "max_depth": 2,
+        "min_child_weight": 1,
+        "n_estimators": 300
+      },
+      "cv5_roc_auc_used_for_tuning": 0.7953,
+      "nested_cv_roc_auc (report this)": "0.787 (0.009)"
+    },
+    "SVM (RBF)": {
+      "file": "svm_rbf_calibrated.joblib",
+      "best_params": {
+        "C": 0.3,
+        "gamma": "scale"
+      },
+      "cv5_roc_auc_used_for_tuning": 0.7998,
+      "nested_cv_roc_auc (report this)": "0.792 (0.007)"
+    }
+  },
+  "warning": "Report the nested-CV performance (Table T09). Research model, not a diagnostic test.",
+  "seed": 2026,
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5"
+  }
+}

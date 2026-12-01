@@ -1,0 +1,55 @@
+﻿rank,feature,mean_abs_shap,mean_shap_when_high,direction_spearman_value_vs_shap,feature_type,direction,shap_unit
+1,pss_helplessness,0.0661,0.0487,0.8999,modifiable: psychological / sleep,higher value -> higher risk,probability
+2,gad7_total,0.046,0.0303,0.9236,modifiable: psychological / sleep,higher value -> higher risk,probability
+3,phq9_total,0.0425,0.0263,0.9211,modifiable: psychological / sleep,higher value -> higher risk,probability
+4,reason_overcome_loneliness,0.0368,0.0299,0.8647,modifiable: motive for use,higher value -> higher risk,probability
+5,psqi_global,0.0283,0.0198,0.8294,modifiable: psychological / sleep,higher value -> higher risk,probability
+6,log_fb_friends,0.0271,0.0125,0.875,modifiable: usage behaviour,higher value -> higher risk,probability
+7,daily_internet_hours,0.0192,0.0094,0.7391,modifiable: usage behaviour,higher value -> higher risk,probability
+8,log_reactions_per_day,0.0192,0.0043,0.5662,modifiable: usage behaviour,higher value -> higher risk,probability
+9,bedtime_hours_after_9pm,0.0153,0.0058,0.8524,modifiable: psychological / sleep,higher value -> higher risk,probability
+10,years_on_social_media,0.0136,-0.0153,-0.6246,non-modifiable (demographic/context),higher value -> lower risk,probability
+11,peak_use_all_day,0.0126,0.013,0.8367,modifiable: usage behaviour,higher value -> higher risk,probability
+12,log_followers,0.012,-0.0016,0.4473,modifiable: usage behaviour,higher value -> higher risk,probability
+13,n_social_accounts,0.0117,0.0032,0.5902,modifiable: usage behaviour,higher value -> higher risk,probability
+14,log_posts_per_day,0.0109,0.009,0.787,modifiable: usage behaviour,higher value -> higher risk,probability
+15,internet_spend_bdt_month,0.0104,0.0006,0.5874,modifiable: usage behaviour,higher value -> higher risk,probability
+16,log_family_income,0.0101,-0.0104,-0.339,non-modifiable (demographic/context),higher value -> lower risk,probability
+17,cohort_seniority,0.0097,-0.027,-0.8764,non-modifiable (demographic/context),higher value -> lower risk,probability
+18,sleep_hours,0.0076,-0.0024,0.3577,modifiable: psychological / sleep,higher value -> higher risk,probability
+19,offline_hobbies,0.007,-0.0127,-0.8199,modifiable: usage behaviour,higher value -> lower risk,probability
+20,age,0.0069,-0.0104,-0.4253,non-modifiable (demographic/context),higher value -> lower risk,probability
+21,residence_urban,0.0068,-0.0068,-0.8195,non-modifiable (demographic/context),higher value -> lower risk,probability
+22,reason_special_pages,0.0055,0.0024,0.77,modifiable: motive for use,higher value -> higher risk,probability
+23,purpose_sports,0.005,0.0024,0.83,modifiable: motive for use,higher value -> higher risk,probability
+24,offline_photography,0.0047,-0.0063,-0.8273,modifiable: usage behaviour,higher value -> lower risk,probability
+25,offline_music,0.0047,-0.0045,-0.7424,modifiable: usage behaviour,higher value -> lower risk,probability
+26,device_laptop,0.0042,-0.0087,-0.7937,non-modifiable (demographic/context),higher value -> lower risk,probability
+27,sex_female,0.0041,-0.0047,-0.7045,non-modifiable (demographic/context),higher value -> lower risk,probability
+28,reason_no_specific,0.0041,0.0022,0.5991,modifiable: motive for use,higher value -> higher risk,probability
+29,peak_use_evening,0.0039,-0.0149,-0.619,modifiable: usage behaviour,higher value -> lower risk,probability
+30,network_4g,0.0038,0.0012,0.6286,non-modifiable (demographic/context),higher value -> higher risk,probability
+31,has_fake_id,0.0038,0.0076,0.4851,modifiable: usage behaviour,higher value -> higher risk,probability
+32,reason_news_updates,0.0037,0.001,0.7347,modifiable: motive for use,higher value -> higher risk,probability
+33,reason_shopping,0.0037,-0.0039,-0.5779,modifiable: motive for use,higher value -> lower risk,probability
+34,religion_islam,0.0036,0.001,0.6019,non-modifiable (demographic/context),higher value -> higher risk,probability
+35,tries_to_limit_use,0.0036,-0.007,-0.7713,modifiable: usage behaviour,higher value -> lower risk,probability
+36,lives_in_hostel,0.0034,-0.0035,-0.7318,non-modifiable (demographic/context),higher value -> lower risk,probability
+37,reason_follow_celebrity,0.0033,-0.0008,0.2207,modifiable: motive for use,higher value -> higher risk,probability
+38,has_personal_income,0.003,0.0025,0.5736,non-modifiable (demographic/context),higher value -> higher risk,probability
+39,offline_sports_exercise,0.0027,-0.0008,0.2589,modifiable: usage behaviour,higher value -> higher risk,probability
+40,purpose_professional,0.0024,-0.0045,-0.446,modifiable: motive for use,higher value -> lower risk,probability
+41,peak_use_deep_night,0.0024,-0.0023,-0.1274,modifiable: usage behaviour,higher value -> lower risk,probability
+42,lives_with_parents,0.0022,-0.0003,0.2252,non-modifiable (demographic/context),higher value -> higher risk,probability
+43,offline_travel,0.0021,-0.0014,0.107,modifiable: usage behaviour,higher value -> higher risk,probability
+44,residence_suburban,0.0021,0.0031,0.2847,non-modifiable (demographic/context),higher value -> higher risk,probability
+45,reason_information,0.002,-0.0016,-0.1103,modifiable: motive for use,higher value -> lower risk,probability
+46,device_desktop,0.002,-0.0046,-0.3859,non-modifiable (demographic/context),higher value -> lower risk,probability
+47,purpose_entertainment,0.0019,0.0003,0.5962,modifiable: motive for use,higher value -> higher risk,probability
+48,purpose_news,0.0018,-0.0009,0.26,modifiable: motive for use,higher value -> higher risk,probability
+49,reason_communication,0.0016,-0.0011,-0.0197,modifiable: motive for use,mixed / weak,probability
+50,device_tablet,0.0015,-0.0031,-0.2403,non-modifiable (demographic/context),higher value -> lower risk,probability
+51,married,0.0013,-0.012,-0.4362,non-modifiable (demographic/context),higher value -> lower risk,probability
+52,lives_alone,0.001,-0.0016,-0.0813,non-modifiable (demographic/context),mixed / weak,probability
+53,purpose_social_connection,0.0006,-0.0,0.3854,modifiable: motive for use,higher value -> higher risk,probability
+54,purpose_study,0.0004,0.0,0.233,modifiable: motive for use,higher value -> higher risk,probability

@@ -1,0 +1,55 @@
+﻿feature,std_coefficient,odds_ratio_per_SD,feature_type,selected_by_L1
+pss_helplessness,0.4595,1.5833,modifiable: psychological / sleep,True
+reason_overcome_loneliness,0.3541,1.425,modifiable: motive for use,True
+phq9_total,0.2725,1.3133,modifiable: psychological / sleep,True
+cohort_seniority,-0.256,0.7741,non-modifiable (demographic/context),True
+log_fb_friends,0.2479,1.2813,modifiable: usage behaviour,True
+peak_use_all_day,0.2012,1.2228,modifiable: usage behaviour,True
+gad7_total,0.154,1.1665,modifiable: psychological / sleep,True
+log_posts_per_day,0.1476,1.159,modifiable: usage behaviour,True
+offline_hobbies,-0.126,0.8816,modifiable: usage behaviour,True
+psqi_global,0.099,1.1041,modifiable: psychological / sleep,True
+log_reactions_per_day,0.0858,1.0895,modifiable: usage behaviour,True
+bedtime_hours_after_9pm,0.0816,1.0851,modifiable: psychological / sleep,True
+daily_internet_hours,0.0654,1.0676,modifiable: usage behaviour,True
+has_fake_id,0.0598,1.0616,modifiable: usage behaviour,True
+log_family_income,-0.0578,0.9438,non-modifiable (demographic/context),True
+reason_communication,-0.057,0.9446,modifiable: motive for use,True
+residence_urban,-0.0531,0.9483,non-modifiable (demographic/context),True
+device_laptop,-0.0452,0.9558,non-modifiable (demographic/context),True
+reason_shopping,-0.0452,0.9558,modifiable: motive for use,True
+offline_sports_exercise,0.0432,1.0442,modifiable: usage behaviour,True
+offline_photography,-0.0368,0.9639,modifiable: usage behaviour,True
+residence_suburban,0.0364,1.037,non-modifiable (demographic/context),True
+religion_islam,0.0304,1.0309,non-modifiable (demographic/context),True
+reason_special_pages,0.0288,1.0292,modifiable: motive for use,True
+lives_in_hostel,-0.0257,0.9747,non-modifiable (demographic/context),True
+has_personal_income,0.0134,1.0135,non-modifiable (demographic/context),True
+peak_use_evening,-0.01,0.99,modifiable: usage behaviour,True
+sleep_hours,0.0083,1.0084,modifiable: psychological / sleep,True
+offline_music,-0.0017,0.9983,modifiable: usage behaviour,True
+internet_spend_bdt_month,0.0,1.0,modifiable: usage behaviour,False
+sex_female,0.0,1.0,non-modifiable (demographic/context),False
+age,0.0,1.0,non-modifiable (demographic/context),False
+n_social_accounts,0.0,1.0,modifiable: usage behaviour,False
+peak_use_deep_night,0.0,1.0,modifiable: usage behaviour,False
+lives_alone,0.0,1.0,non-modifiable (demographic/context),False
+lives_with_parents,0.0,1.0,non-modifiable (demographic/context),False
+married,0.0,1.0,non-modifiable (demographic/context),False
+years_on_social_media,0.0,1.0,non-modifiable (demographic/context),False
+log_followers,0.0,1.0,modifiable: usage behaviour,False
+reason_no_specific,0.0,1.0,modifiable: motive for use,False
+purpose_social_connection,0.0,1.0,modifiable: motive for use,False
+reason_news_updates,0.0,1.0,modifiable: motive for use,False
+purpose_entertainment,0.0,1.0,modifiable: motive for use,False
+purpose_news,0.0,1.0,modifiable: motive for use,False
+purpose_study,0.0,1.0,modifiable: motive for use,False
+purpose_sports,0.0,1.0,modifiable: motive for use,False
+network_4g,0.0,1.0,non-modifiable (demographic/context),False
+device_desktop,0.0,1.0,non-modifiable (demographic/context),False
+device_tablet,0.0,1.0,non-modifiable (demographic/context),False
+purpose_professional,0.0,1.0,modifiable: motive for use,False
+tries_to_limit_use,0.0,1.0,modifiable: usage behaviour,False
+reason_information,0.0,1.0,modifiable: motive for use,False
+reason_follow_celebrity,0.0,1.0,modifiable: motive for use,False
+offline_travel,0.0,1.0,modifiable: usage behaviour,False

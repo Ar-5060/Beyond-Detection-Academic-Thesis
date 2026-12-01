@@ -1,0 +1,14 @@
+﻿recomputed,dataset_column,n_compared,exact_agreement,pearson_r,n_missing_recomputed,note
+bfas_total,Bergen_score_18,720,0.994,0.998,0,
+bfas6_total,BFAS_sum_six,720,1.0,1.0,0,
+cias_total,CIAS_Total_Score,720,0.978,0.991,0,
+phq9_total,PHQ_9_total_score,720,0.996,0.999,0,
+gad7_total,GAD_total_score,720,0.99,0.996,0,
+pss10_total,PSS_total_score,720,0.196,0.686,0,"dataset total = plain sum of raw items (100% match) - items 4,5,7,8 were NOT reverse scored in the original; recomputed score uses correct reverse scoring"
+psqi_c3_duration,PSQIDURAT,720,0.924,0.902,0,Q4a read as hours.minutes (5.30 = 5.5 h)
+psqi_c2_latency,PSQILATEN_CAT,719,0.999,0.999,1,
+psqi_c5_disturbance,PSQIDISTB_cat,720,0.878,0.772,0,original PSQIDISTB sum does not match items Q5b-Q5j; recomputed from items
+psqi_c7_daytime,PSQIDAYDYS,671,0.0,0.899,49,differs by design: Q8/Q9 recoded from 1-4 to 0-3
+psqi_c4_efficiency,PSQIHSE,716,0.926,0.834,4,
+psqi_c1_quality,PSQISLPQUAL,719,0.999,0.997,1,
+psqi_c6_medication,PSQIMEDS,686,0.038,0.978,34,differs by design: Q7 recoded from 1-4 to 0-3
