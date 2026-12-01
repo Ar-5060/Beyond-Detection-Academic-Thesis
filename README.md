@@ -1,6 +1,5 @@
 # Beyond Detection: Behavioral Phenotyping of Problematic Social Media Use Among Bangladeshi Students Using Explainable ML and Intervention Mapping
 
-পুরো থিসিসের analysis code, data ও result এই ফোল্ডারে আছে। একটা command দিয়ে সব ধাপ আবার চালানো যায়, আর প্রতিবার একই result আসবে (fixed seed = 2026)।
 
 Pipeline: **clean data → measurement & label → phenotype (LPA) → explainable ML (nested CV + SHAP) → profile-level SHAP → external check → intervention mapping → sensitivity analyses**
 
@@ -26,9 +25,7 @@ Pipeline: **clean data → measurement & label → phenotype (LPA) → explainab
 
 ## Windows-এ প্রথমবার সেটআপ (VS Code, PowerShell)
 
-1. Zip-টা খুলে ভেতরের সব কিছু `Thesis Coding workplace` ফোল্ডারে রাখুন, যাতে `01_Data`, `02_Code`, `README.md` ইত্যাদি সরাসরি ওই ফোল্ডারের ভেতরে থাকে (ভেতরে আরেকটা ফোল্ডার নয়)।
-2. VS Code-এ `File → Open Folder → Thesis Coding workplace`। "Restricted Mode" দেখালে **Trust** চাপুন।
-3. Terminal খুলুন (`Ctrl + ~`), তারপর এক এক করে:
+Terminal খুলুন (`Ctrl + ~`), তারপর এক এক করে:
 
 ```powershell
 python --version                     # Python 3.10-3.13 হওয়া ভালো
